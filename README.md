@@ -165,6 +165,9 @@ cd base_bloc_cubit
 # 2. Cài đặt dependencies cho core/ và app chính
 cd core && flutter pub get && cd .. && flutter pub get
 
+# (Tùy chọn) Khởi tạo Mason bricks cục bộ nếu muốn chạy mason make trong repo này
+mason get
+
 # 3. Sinh mã nguồn (l10n, DI, Retrofit, JSON, Typed GoRouter, Assets)
 # Lưu ý: Toàn bộ file *.g.dart / *.config.dart / gen/ không commit lên Git
 dart run intl_utils:generate

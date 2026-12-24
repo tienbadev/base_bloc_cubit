@@ -92,6 +92,9 @@ bool _shouldSkip(String relativePath) {
   if (segments.contains('.dart_tool')) return true;
   if (segments.contains('build')) return true;
   if (segments.last == 'pubspec.lock') return true;
+  if (segments.last == '.flutter-plugins') return true;
+  if (segments.last == '.flutter-plugins-dependencies') return true;
+  if (segments.last == '.metadata') return true;
   if (relativePath.endsWith('.g.dart')) return true;
   if (relativePath.endsWith('.freezed.dart')) return true;
   if (relativePath.endsWith('.config.dart')) return true;
